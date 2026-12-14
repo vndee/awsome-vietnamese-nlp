@@ -50,6 +50,8 @@
 - [VietnameseWAC](https://xltiengviet.fandom.com/wiki/VietnameseWAC): The dataset comprises a substantial collection of Vietnamese text, consisting of 129,781,089 tokens and 106,464,835 words, which have been automatically segmented and labeled as per Kilgarriff, A., and Le-Hong, P., 2012.
 - [Vietlex Corpus](https://www.vietlex.com/help/about_corpus.htm): Vietlex's Vietnamese Corpus, a pioneering effort in Vietnam since 1998, contains about 80 million syllables from various sources.
 - [Lexical Database of Vietnamese](https://era.library.ualberta.ca/items/90d5b06c-e508-45b3-8526-3509bceb930e): A lexical database of Vietnamese contains various lexical information derived from two Vietnamese corpora.
+- [Native Expressions](https://huggingface.co/datasets/liemnguyendl/vi-native-expressions): 1,399 everyday English expressions in 108 situations, each paired with the Vietnamese line a native speaker would naturally say instead (not a literal translation), plus IPA, usage notes and a bilingual dialogue. CC BY 4.0, LLM-drafted and human-reviewed.
+- [Vietnamese AI Benchmark](https://huggingface.co/datasets/liemnguyendl/vietnamese-ai-benchmark): Evaluates whether LLMs say what a Vietnamese speaker would actually say for an English line in context. Model outputs, blind LLM-judge scores (meaning, attitude, naturalness) and blind human pairwise votes. CC BY 4.0. [Leaderboard](https://huggingface.co/spaces/liemnguyendl/vietnamese-ai-benchmark).
 
 ### Text Processing Toolkit
 - [coccoc-tokenizer](https://github.com/coccoc/coccoc-tokenizer): High performance tokenizer for Vietnamese language. It is written in C++ with Python and Java bindings.
